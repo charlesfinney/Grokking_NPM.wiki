@@ -24,7 +24,7 @@ https://gitforwindows.org/
 #### COMMANDS: you may find all commands here:
 https://gist.github.com/charlesfinney/efee0fbdacd9230c2fcd23a63f0b86f1
   
-[#### Lets get started:](#)
+#### [01_Lets get started:](#)
 step 1  
 create a folder called npmapp  
 step 2  
