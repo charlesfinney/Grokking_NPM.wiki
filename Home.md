@@ -1,32 +1,49 @@
-# Welcome to the Grokking NPM
+# Welcome to the Grokking NPM Step by Step 
 beginner-friendly tutorial on NPM - Node Package Manager
   
-#### today we will cover:  
-Install and remove modules
-Update modules
-All about package.json
-Set init defaults
-Local & global modules
-Dependencies & dev dependencies
-Listing modules
-Semantic Versioning
-NPM Scripts
+### OVERVIEW: today we will cover,  
+Install and remove modules  
+Update modules  
+All about package.json  
+Set init defaults  
+Local & global modules  
+Dependencies & dev dependencies  
+Listing modules  
+Semantic Versioning  
+NPM Scripts  
   
-#### Lets get started:
-#### COMMANDS:
+
+### Things You'll Need: download & install 
+nodejs:  
+https://nodejs.org/en/  
+npm:  
+https://www.npmjs.com/  
+GitBash:  
+https://gitforwindows.org/
+  
+#### COMMANDS: you may find all commands here:
 https://gist.github.com/charlesfinney/efee0fbdacd9230c2fcd23a63f0b86f1
   
+#### Lets get started:  
+step 1  
+create a folder called npmapp  
+step 2  
+open the npmapp folder with your code editor in one window  
+and also open the npmapp folder with Gitbash  
+
+
+
   
 #### BECOME A PATRON: Show Support NOW & get rewards and mad perks!
 http://www.patreon.com/charlesfinney
   
 #### ONE TIME DONATIONS:
-http://www.paypal.me/charlesfinney
+add bitcoin and ether addresses for charlesfinney
   
 #### COURSES & MORE INFO:
 http://165.227.96.238/
   
-#### FOLLOW FINNEY:  
+#### FOLLOW: Charles Finney  
 ##### crypto based
 https://www.minds.com/CharlesFinney
 ##### legacy media
