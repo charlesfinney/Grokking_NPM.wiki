@@ -1,4 +1,4 @@
-[#### Lets get started:](#)
+#### [Lets get started:](#)
 _step 1_  
 create a folder called npmapp  
 step 2  
