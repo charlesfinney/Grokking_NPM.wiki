@@ -6,7 +6,7 @@ open the npmapp folder with your code editor in one window
 and also open the npmapp folder with Gitbash  
 
 
-## Next: [Manual operations](02-manual-operations.md)
+## Next: [Manual operations](00-Welcome-&-Prerequisites.md)
   
 #### BECOME A PATRON: Show Support NOW & get rewards and mad perks!
 http://www.patreon.com/charlesfinney
