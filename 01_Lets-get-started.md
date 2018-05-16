@@ -1,5 +1,5 @@
 [#### Lets get started:](#)
-step 1  
+_step 1_  
 create a folder called npmapp  
 step 2  
 open the npmapp folder with your code editor in one window  
