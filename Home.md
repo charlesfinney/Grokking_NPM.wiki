@@ -17,7 +17,7 @@ NPM Scripts
 https://gist.github.com/charlesfinney/efee0fbdacd9230c2fcd23a63f0b86f1
   
   
-#### BECOME A PATRON: Show support & get perks!
+#### BECOME A PATRON: Show Support NOW & get rewards and mad perks!
 http://www.patreon.com/charlesfinney
   
 #### ONE TIME DONATIONS:
