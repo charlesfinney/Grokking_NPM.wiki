@@ -1,7 +1,7 @@
-# Welcome to the Grokking NPM Step by Step 
-beginner-friendly tutorial on NPM - Node Package Manager
+# Welcome to the Grokking NPM
+beginner-friendly step by step tutorial on **NPM - Node Package Manager**
   
-### OVERVIEW: today we will cover,  
+### OVERVIEW - we will cover,  
 Install and remove modules  
 Update modules  
 All about package.json  
@@ -13,7 +13,7 @@ Semantic Versioning
 NPM Scripts  
   
 
-### Things You'll Need: download & install 
+### Things You'll Need - download & install 
 nodejs:  
 https://nodejs.org/en/  
 npm:  
@@ -24,7 +24,7 @@ https://gitforwindows.org/
 #### COMMANDS: you may find all commands here:
 https://gist.github.com/charlesfinney/efee0fbdacd9230c2fcd23a63f0b86f1
   
-#### [01_Lets get started:](#)
+#### [01_Lets get started:](https://github.com/charlesfinney/Grokking_NPM/wiki/01-Lets-get-started)
 step 1  
 create a folder called npmapp  
 step 2  
